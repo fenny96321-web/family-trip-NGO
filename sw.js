@@ -1,5 +1,5 @@
 // 更新 index.html 後，請把 V 的版本號加 1，手機才會抓到新版
-var V = 'trip-v1';
+var V = 'trip-v2';
 var FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(V).then(function (c) { return c.addAll(FILES); }).then(function () { return self.skipWaiting(); }));
